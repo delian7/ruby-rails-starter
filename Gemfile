@@ -50,6 +50,14 @@ group :development do
   gem "web-console"
 end
 
+group :development, :test do
+  gem 'rspec-rails'
+  gem 'dotenv-rails'
+  gem 'httparty'
+  gem 'webmock'
+  gem 'vcr'
+end
+
 group :test do
   # Use system testing [https://guides.rubyonrails.org/testing.html#system-testing]
   gem "capybara"
